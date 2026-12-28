@@ -8,7 +8,8 @@ theme:
     primary: indigo
     accent: teal
 nav:
-  - 구축 로드맵: index.md
+  - 첫 협업 실습: index.md
 markdown_extensions:
   - admonition
   - tables
+
