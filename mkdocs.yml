@@ -1,0 +1,14 @@
+site_name: Team-AI-Agents 구축 가이드
+site_url: https://team-ai-agents.github.io/agent-docs/
+theme:
+  name: material
+  language: ko
+  font: false
+  palette:
+    primary: indigo
+    accent: teal
+nav:
+  - 구축 로드맵: index.md
+markdown_extensions:
+  - admonition
+  - tables
