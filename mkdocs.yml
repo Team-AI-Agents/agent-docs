@@ -1,15 +1,73 @@
 site_name: Team-AI-Agents 구축 가이드
 site_url: https://team-ai-agents.github.io/agent-docs/
+site_description: Apple Silicon에서 로컬 모델과 Codex를 연결하는 실습 가이드
+site_author: Team-AI-Agents
+
 theme:
   name: material
-  language: ko
+  variant: classic
   font: false
+  language: ko
+
+  # 항상 Dark Theme 사용
+  # OS / Browser의 Light/Dark 설정과 관계없이 slate scheme으로 고정한다.
+  # Toggle을 제공하지 않으므로 사이트는 항상 Dark 상태로 표시된다.
   palette:
+    scheme: slate
     primary: indigo
-    accent: teal
-nav:
-  - 첫 협업 실습: index.md
+    accent: light-blue
+
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.prune
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - search.highlight
+    - search.share
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/toc-toggle.js
+
+
+
+plugins:
+  - search:
+      lang: ko
+
 markdown_extensions:
   - admonition
+  - attr_list
+  - md_in_html
   - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.keys
+  - pymdownx.mark
 
+nav:
+  - 로컬 LLM 환경:
+      - 실행 환경 비교와 구축: index.md
+  - 에이전트 협업:
+      - MicroServer와 메일 실습: first-agent.md
