@@ -1,6 +1,6 @@
 site_name: Team-AI-Agents 구축 가이드
 site_url: https://team-ai-agents.github.io/agent-docs/
-site_description: Apple Silicon에서 로컬 모델과 Codex를 연결하는 실습 가이드
+site_description: Codex가 업무별 로컬 에이전트를 만들고 실행해 결과를 검증하는 협업 가이드
 site_author: Team-AI-Agents
 
 theme:
@@ -67,9 +67,9 @@ markdown_extensions:
   - pymdownx.mark
 
 nav:
-  - 로컬 LLM 환경:
-      - 실행 환경 비교와 구축: index.md
+  - 협업 설계와 실행 환경:
+      - 역할 분담과 로컬 LLM 구축: index.md
       - 네 가지 로컬 LLM 개발 방식: runtimes.md
       - Qwen4 메모리와 성능 수치: memory.md
-  - 에이전트 협업:
+  - 에이전트 구현과 검증:
       - MicroServer와 메일 실습: first-agent.md
