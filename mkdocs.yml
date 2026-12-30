@@ -69,5 +69,7 @@ markdown_extensions:
 nav:
   - 로컬 LLM 환경:
       - 실행 환경 비교와 구축: index.md
+      - 네 가지 로컬 LLM 개발 방식: runtimes.md
+      - Qwen4 메모리와 성능 수치: memory.md
   - 에이전트 협업:
       - MicroServer와 메일 실습: first-agent.md
