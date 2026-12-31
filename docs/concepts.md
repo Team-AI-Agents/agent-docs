@@ -56,7 +56,7 @@ Codex가 작업을 맡기기 전에 기존 도구의 입력, 출력, 권한을 �
 
 메일 제목에 ‘주문’이 포함되면 무조건 보존해야 한다고 정했다면 Python이 먼저 처리할 수 있다. 그 밖의 제목에서 할인 행사와 단순 공지를 구분할 때 모델의 해석을 활용한다. 모델이 광고라고 답해도 실제 이동이나 삭제 여부는 별도 규칙과 승인 절차에 따른다.
 
-[선정 기준 · 업무에 맞는 로컬 LLM 고르기](index.md#model) · [준비 항목으로 돌아가기](index.md#components)
+[선정 기준 · 업무에 맞는 로컬 LLM 고르기](local-llm.md#model) · [준비 항목으로 돌아가기](index.md#components)
 
 ## Python과 에이전트 구현 { #python }
 
@@ -68,7 +68,7 @@ Codex가 작업을 맡기기 전에 기존 도구의 입력, 출력, 권한을 �
 
 예를 들어 ‘원문에 있는 코드 한 줄만 반환하라’는 지시는 모델에 기대하는 행동이다. 실제로 그 줄이 원문에 있는지 확인하는 것은 Python 코드가 보장할 규칙이다.
 
-[실습 · Python 개발 환경 준비하기](first-agent.md#python) · [준비 항목으로 돌아가기](index.md#components)
+[실습 · Python 개발 환경 준비하기](python-env.md#python) · [준비 항목으로 돌아가기](index.md#components)
 
 ## 추론 서버와 모델 API { #inference }
 
@@ -80,7 +80,7 @@ Codex가 작업을 맡기기 전에 기존 도구의 입력, 출력, 권한을 �
 
 서버에 모델을 계속 적재해 두면 에이전트 코드를 수정해 다시 실행해도 모델을 매번 불러올 필요가 없다. 서버가 응답하는지 확인하는 시험과 에이전트가 정확히 분류하는지 확인하는 시험도 분리할 수 있다.
 
-[개념 · 추론 서버와 에이전트의 역할](llm-basics.md#server) · [비교 · 로컬 LLM 구축 환경별 특징·장점·제약 사항](runtimes.md) · [실습 · 모델 API 확인하기](index.md#api) · [준비 항목으로 돌아가기](index.md#components)
+[개념 · 추론 서버와 에이전트의 역할](llm-basics.md#server) · [비교 · 로컬 LLM 구축 환경별 특징·장점·제약 사항](runtimes.md) · [실습 · 모델 API 확인하기](model-api.md#api) · [준비 항목으로 돌아가기](index.md#components)
 
 ## LangGraph의 상태와 실행 흐름 { #langgraph }
 
@@ -94,7 +94,7 @@ Codex가 작업을 맡기기 전에 기존 도구의 입력, 출력, 권한을 �
 
 첫 응답이 원문과 다르면 조건을 더 구체적으로 알려 한 번 더 요청한다. 두 번째에도 근거가 없으면 검토 상태로 종료한다. 이 두 번의 제한은 이번 실습에서 정한 정책이다.
 
-[실습 · 재시도 및 종료 경로 시험하기](first-agent.md#graph) · [준비 항목으로 돌아가기](index.md#components)
+[실습 · 재시도 및 종료 경로 시험하기](langgraph.md#graph) · [준비 항목으로 돌아가기](index.md#components)
 
 ## MCP로 Codex와 로컬 도구 연결하기 { #mcp }
 
@@ -106,7 +106,7 @@ Codex가 작업을 맡기기 전에 기존 도구의 입력, 출력, 권한을 �
 
 **두 연결의 차이**를 기억하면 구성이 단순해진다. Codex가 로컬 기능을 실행할 때는 MCP를 사용하고, 로컬 에이전트가 Qwen4에 질문할 때는 oMLX의 모델 API를 사용한다.
 
-[실습 · Codex에 MCP 도구 등록하기](first-agent.md#mcp) · [준비 항목으로 돌아가기](index.md#components)
+[실습 · Codex에 MCP 도구 등록하기](mcp.md#mcp) · [준비 항목으로 돌아가기](index.md#components)
 
 ## 벡터 DB가 필요한 경우 { #vector-db }
 
@@ -116,4 +116,4 @@ Codex가 작업을 맡기기 전에 기존 도구의 입력, 출력, 권한을 �
 
 검색한 문서 일부를 모델에 함께 전달하면 답변에 참고할 근거를 제공할 수 있다. 다만 유사도가 높아도 질문에 맞는 문서인지는 따로 검증해야 한다. 실제 질문과 정답 문서를 준비해 기존 검색보다 정확해지는지 먼저 비교한다.
 
-[실습 · 벡터 검색 도입 여부 평가하기](first-agent.md#search) · [준비 항목으로 돌아가기](index.md#components)
+[실습 · 벡터 검색 도입 여부 평가하기](projects.md#search) · [준비 항목으로 돌아가기](index.md#components)

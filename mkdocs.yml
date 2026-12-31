@@ -68,8 +68,14 @@ markdown_extensions:
 
 nav:
   - 구축 가이드:
-      - Codex와 로컬 에이전트 협업 환경 구축 가이드: index.md
-      - Codex에 로컬 에이전트 제작과 실행 맡기기: first-agent.md
+      - "01. Codex와 로컬 에이전트 협업 아키텍처": index.md
+      - "02. 로컬 LLM 구축 및 성능 검증": local-llm.md
+      - "03. Python 개발 환경 구축 및 검증": python-env.md
+      - "04. Python과 로컬 LLM API 연동": model-api.md
+      - "05. 로컬 AI 에이전트 개발": first-agent.md
+      - "06. LangGraph 기반 워크플로 구축": langgraph.md
+      - "07. MCP를 통한 Codex 연동": mcp.md
+      - "08. 실전 프로젝트 적용": projects.md
   - 기술 레퍼런스:
       - 에이전트 아키텍처:
           - 에이전트 협업의 구성 요소와 역할: concepts.md

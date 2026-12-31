@@ -107,7 +107,7 @@ sequenceDiagram
 
 ## Qwen4에서 Glimmer로 바꾸려면? { #switch }
 
-모델 호출을 공통 함수에 모으고, 서버 주소와 모델 ID는 설정으로 분리한다. 이 가이드의 [Python API 검증](index.md#api)에서는 각각 `LOCAL_LLM_URL`과 `LOCAL_LLM_MODEL`을 사용한다.
+모델 호출을 공통 함수에 모으고, 서버 주소와 모델 ID는 설정으로 분리한다. 이 가이드의 [Python 클라이언트 검증](model-api.md#api)에서는 각각 `LOCAL_LLM_URL`과 `LOCAL_LLM_MODEL`을 사용한다.
 
 1. **호환성** — 설치한 oMLX 버전이 새 모델의 구조와 양자화 형식을 지원하는지 확인한다. 호환 배포본을 내려받고 기존 모델을 내린 뒤 새 모델을 단독으로 시험한다.
 2. **모델 설정** — 새 모델에 맞게 문맥 길이와 메모리 한도를 확인한다. Qwen4 전용 조회표 설정을 다른 모델에 그대로 적용하지 않는다.
@@ -116,4 +116,4 @@ sequenceDiagram
 
 응답 형식과 업무 검증을 모두 통과하면 기존 에이전트 코드를 그대로 사용할 수 있다. 결과가 달라지면 먼저 모델별 지시문과 응답 처리 코드를 점검한다.
 
-[다음 · 로컬 LLM 구축 환경별 특징·장점·제약 사항](runtimes.md) · [실습 · 로컬 모델 API 구축 순서](index.md#setup)
+[다음 · 로컬 LLM 구축 환경별 특징·장점·제약 사항](runtimes.md) · [실습 · 로컬 LLM 구축 및 성능 검증](local-llm.md#setup)

@@ -1,6 +1,6 @@
 # Qwen4 메모리와 성능 수치 읽기
 
-[구축 가이드로 돌아가기](index.md) · [로컬 LLM 구축 환경별 특징·장점·제약 사항](runtimes.md)
+[로컬 LLM 구축 및 성능 검증으로 돌아가기](local-llm.md) · [로컬 LLM 구축 환경별 특징·장점·제약 사항](runtimes.md)
 
 에이전트가 코드를 검토하는 동안 개발자는 같은 장비에서 테스트를 실행한다. 따라서 모델이 한 번 실행되는지와 빌드 중에도 계속 사용할 수 있는지를 나눠 확인한다. 여기서는 현재 후보인 Qwen4를 예로 든다.
 
@@ -109,4 +109,4 @@ float[] features = ngramTable.get(List.of(123, 456, 789));
 
 **4,096토큰으로 상한을 정하면 입력 4,096개를 채운 뒤 답변을 추가할 수 없다.** 예를 들어 입력 3,000개와 출력 256개를 쓰면 840개가 남는다. 도구 설명과 추론 토큰도 예산에 포함한다. 공개 결과를 재현할 때만 해당 페이지의 레시피와 앱 버전을 대조한다. 일상용 설정과 같은 결과를 기대하지 않는다.
 
-[구축 4단계로 돌아가기](index.md#settings) · [Apple의 메모리 압력과 스왑 설명](https://support.apple.com/guide/activity-monitor/actmntr1004/mac)
+[구축 4단계로 돌아가기](local-llm.md#settings) · [Apple의 메모리 압력과 스왑 설명](https://support.apple.com/guide/activity-monitor/actmntr1004/mac)
