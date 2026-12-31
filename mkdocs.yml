@@ -70,6 +70,7 @@ nav:
   - 협업 설계와 실행 환경:
       - 역할 분담과 로컬 LLM 구축: index.md
       - 에이전트 협업의 구성 요소와 역할: concepts.md
+      - 로컬 LLM 실행 환경의 이해: llm-basics.md
       - 네 가지 로컬 LLM 개발 방식: runtimes.md
       - Qwen4 메모리와 성능 수치: memory.md
   - 에이전트 구현과 검증:
