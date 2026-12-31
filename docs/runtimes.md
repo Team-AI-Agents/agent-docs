@@ -6,17 +6,9 @@ MicroServer의 Java 메서드를 읽고 누락된 입력 검사를 찾는 에이
 
 ## MLX와 oMLX는 어떻게 연결될까? { #mlx }
 
-**MLX는 연산 프레임워크이고 oMLX는 이를 사용하는 추론 서버다.** 추론은 학습된 모델이 입력을 바탕으로 답을 계산하는 과정이다. Python 코드가 직접 모델을 불러올 수도 있고, 이미 모델을 적재한 서버에 질문을 보낼 수도 있다.
+MLX는 연산을 수행하고, MLX-LM은 그 연산으로 언어 모델을 실행하는 라이브러리다. oMLX는 MLX 기반 모델을 API로 제공하는 서버다. 여기서는 MLX-LM의 직접 호출 방식과 세 가지 서버 구성을 비교한다.
 
-| 구성 요소 | 개념 | 개발자가 다루는 대상 |
-| --- | --- | --- |
-| [MLX](https://github.com/ml-explore/mlx) | Apple Silicon용 배열 연산 프레임워크 | 배열, 연산, 메모리 |
-| [MLX-LM](https://github.com/ml-explore/mlx-lm) | MLX 기반 언어 모델 라이브러리와 명령줄 도구 | 모델 객체, 토크나이저, 생성 함수 |
-| [oMLX](https://github.com/jundot/omlx) | MLX 기반 모델을 서비스하는 로컬 추론 서버 | 관리 화면, 모델 ID, HTTP 요청 |
-
-oMLX를 선택해도 내부에서 MLX의 연산을 활용한다. 공식 앱을 이용하는 이번 실습에서 에이전트의 Python 환경에 MLX를 별도로 설치할 필요는 없다.
-
-예를 들어 검토 지시문을 고칠 때, 직접 호출 방식의 일회성 Python 스크립트는 재실행할 때마다 모델을 다시 불러올 수 있다. oMLX에서 모델을 계속 적재해 두면 에이전트만 다시 실행해 같은 모델에 요청할 수 있다. MLX-LM에도 서버 도구가 있다. 아래에서는 차이를 분명히 하기 위해 Python에서 직접 호출하는 방식을 비교한다.
+[더 자세한 설명 보기 · MLX와 MLX-LM](llm-basics.md#mlx) · [추론 서버와 에이전트의 역할](llm-basics.md#server) · [Ollama의 구성](llm-basics.md#ollama)
 
 ## oMLX — 모델 서버를 따로 운영
 
