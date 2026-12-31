@@ -67,11 +67,13 @@ markdown_extensions:
   - pymdownx.mark
 
 nav:
-  - 협업 설계와 실행 환경:
-      - 역할 분담과 로컬 LLM 구축: index.md
-      - 에이전트 협업의 구성 요소와 역할: concepts.md
-      - 로컬 LLM 실행 환경의 이해: llm-basics.md
-      - 네 가지 로컬 LLM 개발 방식: runtimes.md
-      - Qwen4 메모리와 성능 수치: memory.md
-  - 에이전트 구현과 검증:
-      - MicroServer와 메일 실습: first-agent.md
+  - 구축 가이드:
+      - Codex와 로컬 에이전트 협업 환경 구축 가이드: index.md
+      - Codex에 로컬 에이전트 제작과 실행 맡기기: first-agent.md
+  - 기술 레퍼런스:
+      - 에이전트 아키텍처:
+          - 에이전트 협업의 구성 요소와 역할: concepts.md
+      - 로컬 LLM:
+          - 로컬 LLM 실행 환경의 이해: llm-basics.md
+          - 네 가지 로컬 LLM 실행 방식 비교: runtimes.md
+          - Qwen4 메모리와 성능 수치 읽기: memory.md
