@@ -75,7 +75,7 @@ nav:
           - 에이전트 협업의 구성 요소와 역할: concepts.md
       - 로컬 LLM:
           - 로컬 LLM 실행 환경의 이해: llm-basics.md
-          - 네 가지 로컬 LLM 실행 방식 비교: runtimes.md
+          - 로컬 LLM 구축 환경별 특징·장점·제약 사항: runtimes.md
           - Qwen4 메모리와 성능 수치 읽기: memory.md
   - 실전 활용 과제:
       - 기술 문서 기반 교육 영상 자동 생성: technical-video-generation.md

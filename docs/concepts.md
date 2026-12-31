@@ -80,7 +80,7 @@ Codex가 작업을 맡기기 전에 기존 도구의 입력, 출력, 권한을 �
 
 서버에 모델을 계속 적재해 두면 에이전트 코드를 수정해 다시 실행해도 모델을 매번 불러올 필요가 없다. 서버가 응답하는지 확인하는 시험과 에이전트가 정확히 분류하는지 확인하는 시험도 분리할 수 있다.
 
-[개념 · 추론 서버와 에이전트의 역할](llm-basics.md#server) · [비교 · 네 가지 실행 환경](runtimes.md) · [실습 · 모델 API 확인하기](index.md#api) · [준비 항목으로 돌아가기](index.md#components)
+[개념 · 추론 서버와 에이전트의 역할](llm-basics.md#server) · [비교 · 로컬 LLM 구축 환경별 특징·장점·제약 사항](runtimes.md) · [실습 · 모델 API 확인하기](index.md#api) · [준비 항목으로 돌아가기](index.md#components)
 
 ## LangGraph의 상태와 실행 흐름 { #langgraph }
 

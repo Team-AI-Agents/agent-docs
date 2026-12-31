@@ -116,4 +116,4 @@ sequenceDiagram
 
 응답 형식과 업무 검증을 모두 통과하면 기존 에이전트 코드를 그대로 사용할 수 있다. 결과가 달라지면 먼저 모델별 지시문과 응답 처리 코드를 점검한다.
 
-[다음 · 네 가지 로컬 LLM 개발 방식 비교](runtimes.md) · [실습 · 로컬 모델 API 구축 순서](index.md#setup)
+[다음 · 로컬 LLM 구축 환경별 특징·장점·제약 사항](runtimes.md) · [실습 · 로컬 모델 API 구축 순서](index.md#setup)
