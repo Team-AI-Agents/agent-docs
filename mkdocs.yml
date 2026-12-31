@@ -77,3 +77,5 @@ nav:
           - 로컬 LLM 실행 환경의 이해: llm-basics.md
           - 네 가지 로컬 LLM 실행 방식 비교: runtimes.md
           - Qwen4 메모리와 성능 수치 읽기: memory.md
+  - 실전 활용 과제:
+      - 기술 문서 기반 교육 영상 자동 생성: technical-video-generation.md
