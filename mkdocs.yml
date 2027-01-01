@@ -84,5 +84,7 @@ nav:
           - 로컬 LLM 구축 환경별 특징·장점·제약 사항: runtimes.md
           - oMLX 설치와 모델 설정 따라 하기: omlx-setup.md
           - Qwen4 메모리와 성능 수치 읽기: memory.md
+      - Python 개발 환경:
+          - uv와 Python 실행 환경: python-runtime.md
   - 실전 활용 과제:
       - 기술 문서 기반 교육 영상 자동 생성: technical-video-generation.md
